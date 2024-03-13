@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large training data (download separately via scripts/download_librispeech.py)
+LibriSpeech/
+*.tar.gz
+*.tar
+*.zip
+
+# Audio test files
+*.wav
+*.mp3
+*.flac
+!samples/*.wav
+
+# Temporary directories
+temp/
+tmp/
+
+# Model artifacts (these can get huge)
+*.h5
+*.pkl
+fusion_frame_model/
+fusion_frame_encoder.pkl
+
+# Google Cloud credentials
+*.json
+!setup.json
+service-account-*.json
+gcloud-credentials*.json
+
+# Logs
+*.log
+logs/
